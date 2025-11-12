@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+
+    <!-- SEO Básico -->
+    <title>
+      Arte Transportes — Conectando cidades com conforto, segurança e
+      pontualidade
+    </title>
+    <meta
+      name="description"
+      content="Arte Transportes: Conectando cidades com conforto, segurança e pontualidade. Compre sua passagem com a melhor empresa de transporte rodoviário."
+    />
+    <meta
+      name="keywords"
+      content="transporte rodoviário, passagens de ônibus, viagem, Arte Transportes, Salvador, São Paulo, Belo Horizonte"
+    />
+    <meta name="author" content="Arte Transportes" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.artetransportes.com.br/" />
+    <meta
+      property="og:title"
+      content="Arte Transportes — Conectando cidades com conforto"
+    />
+    <meta
+      property="og:description"
+      content="Compre sua passagem com a melhor empresa de transporte rodoviário."
+    />
+    <meta property="og:image" content="assets/logo.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta
+      property="twitter:url"
+      content="https://www.artetransportes.com.br/"
+    />
+    <meta
+      property="twitter:title"
+      content="Arte Transportes — Conectando cidades com conforto"
+    />
+    <meta
+      property="twitter:description"
+      content="Compre sua passagem com a melhor empresa de transporte rodoviário."
+    />
+    <meta property="twitter:image" content="assets/logo.png" />
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#004AAD" />
+    <meta name="msapplication-TileColor" content="#004AAD" />
+
+    <!-- Favicon - Logo da Arte Transportes -->
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/logo.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/logo.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/logo.png" />
+    <link rel="shortcut icon" href="assets/logo.png" />
+
+    <!-- Preconnect para otimização de performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+
+    <!-- Preload recursos críticos -->
+    <link rel="preload" href="styles.css" as="style" />
+    <link rel="preload" href="script.js" as="script" />
+    <link rel="preload" href="assets/logo.png" as="image" />
+
+    <!-- Fontes Google - Estilo Viação Catedral (com display=swap para performance) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- CSS Principal -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="container">
+        <div class="header-content">
+          <div class="logo">
+            <img
+              src="assets/logo.png"
+              alt="Arte Transportes"
+              class="logo-img"
+            />
+            <h1>Arte Transportes</h1>
+          </div>
+          <nav class="nav" id="nav">
+            <ul class="nav-list">
+              <li><a href="#inicio" class="nav-link">Início</a></li>
+              <li>
+                <a href="#missao-visao-valores" class="nav-link">Identidade</a>
+              </li>
+              <li><a href="#cidades" class="nav-link">Cidades</a></li>
+              <li><a href="#faq" class="nav-link">FAQ</a></li>
+              <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+          </nav>
+          <button class="menu-toggle" id="menu-toggle" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Seção Hero -->
+      <section class="hero" id="inicio">
+        <div class="hero-bg"></div>
+        <div class="container">
+          <div class="hero-content">
+            <h2 class="hero-title" data-animate="fade-up">
+              Conectando cidades com conforto, segurança e qualidade.
+            </h2>
+            <p class="hero-subtitle" data-animate="fade-up" data-delay="0.2">
+              Sua jornada começa aqui. Viaje com quem entende de transporte.
+            </p>
+            <a
+              href="#"
+              class="cta-button"
+              id="cta-whatsapp"
+              data-animate="fade-up"
+              data-delay="0.4"
+            >
+              <span>Comprar Passagem</span>
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 2C6.477 2 2 6.477 2 12C2 14.156 2.673 16.168 3.84 17.828L2.5 22.5L7.266 21.228C8.847 21.758 10.493 22 12 22C17.523 22 22 17.523 22 12C22 6.477 17.523 2 12 2ZM17.435 15.158C17.218 15.655 16.1 16.168 15.54 16.347C14.98 16.527 14.42 16.527 13.86 16.347C13.299 16.168 12.016 15.772 10.51 14.606C9.278 13.67 8.441 12.428 8.163 11.95C7.886 11.472 7.629 10.835 7.629 10.298C7.629 9.761 7.788 9.382 7.947 9.176C8.086 9.006 8.354 8.718 8.572 8.468C8.789 8.217 9.057 8.18 9.227 8.143C9.397 8.106 9.615 8.106 9.785 8.106C9.954 8.106 10.169 8.106 10.354 8.423C10.54 8.74 10.879 9.613 10.954 9.792C11.029 9.971 11.029 10.151 10.954 10.33C10.879 10.51 10.804 10.584 10.635 10.771C10.465 10.95 10.316 11.129 10.166 11.335C10.016 11.541 9.875 11.685 9.755 11.83C9.635 11.974 9.53 12.086 9.68 12.23C9.83 12.374 11.75 15.222 14.542 16.485C15.352 16.853 15.897 16.792 16.204 16.755C16.481 16.718 17.394 16.4 17.579 16.183C17.765 15.967 17.765 15.795 17.728 15.688C17.691 15.581 17.579 15.397 17.435 15.158Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção Missão, Visão e Valores -->
+      <section class="missao-visao-valores" id="missao-visao-valores">
+        <!-- Vídeo de Fundo -->
+        <div class="identidade-video-background">
+          <img
+            id="mascote-img"
+            src="mascote.jpeg"
+            alt="Mascote Arte Transportes"
+            style="display: none"
+          />
+          <video
+            id="mascote-video-normal"
+            autoplay
+            loop
+            muted
+            playsinline
+            preload="auto"
+          >
+            <source src="videos/mascotenormal.mp4" type="video/mp4" />
+            Seu navegador não suporta a tag de vídeo.
+          </video>
+          <video
+            id="mascote-video"
+            autoplay
+            loop
+            muted
+            playsinline
+            preload="auto"
+            style="display: none"
+          >
+            <source src="videos/mascotenatal.mp4" type="video/mp4" />
+            Seu navegador não suporta a tag de vídeo.
+          </video>
+          <div id="animacao-fundo-tematica"></div>
+          <!-- Overlay escuro para contraste -->
+          <div class="video-overlay"></div>
+        </div>
+
+        <!-- Conteúdo Flutuante sobre o Vídeo -->
+        <div class="identidade-content-wrapper">
+          <h2 class="section-title" data-animate="fade-up">Nossa Identidade</h2>
+
+          <!-- Carrossel Flutuante -->
+          <div class="identidade-carrossel-container">
+            <div class="identidade-carrossel">
+              <!-- Botão Anterior -->
+              <button
+                class="carousel-nav carousel-nav-prev"
+                aria-label="Anterior"
+              >
+                <i class="fas fa-chevron-left"></i>
+              </button>
+
+              <!-- Slides do Carrossel -->
+              <div class="carousel-slides-wrapper">
+                <!-- Slide Missão -->
+                <div class="carousel-slide active" data-slide="missao">
+                  <div class="carousel-content">
+                    <div class="carousel-icon">
+                      <svg
+                        width="60"
+                        height="60"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M12 2L2 7L12 12L22 7L12 2Z"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M2 17L12 22L22 17"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M2 12L12 17L22 12"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </svg>
+                    </div>
+                    <h3 class="carousel-title">Nossa Missão</h3>
+                    <p class="carousel-description">
+                      Proporcionar a melhor experiência de viagem aos nossos
+                      clientes, garantindo segurança, conforto e pontualidade em
+                      todas as rotas.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Slide Visão -->
+                <div class="carousel-slide" data-slide="visao">
+                  <div class="carousel-content">
+                    <div class="carousel-icon">
+                      <svg
+                        width="60"
+                        height="60"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M1 12S5 4 12 4S23 12 23 12S19 20 12 20S1 12 1 12Z"
+                          stroke="currentColor"
+                          stroke-width="2"
+                        />
+                        <circle
+                          cx="12"
+                          cy="12"
+                          r="3"
+                          stroke="currentColor"
+                          stroke-width="2"
+                        />
+                      </svg>
+                    </div>
+                    <h3 class="carousel-title">Nossa Visão</h3>
+                    <p class="carousel-description">
+                      Ser a principal e mais admirada empresa de transporte
+                      rodoviário do país, reconhecida pela excelência em serviço
+                      e inovação tecnológica.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Slide Valores -->
+                <div class="carousel-slide" data-slide="valores">
+                  <div class="carousel-content">
+                    <div class="carousel-icon">
+                      <svg
+                        width="60"
+                        height="60"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M9 12L11 14L15 10"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                        <path
+                          d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z"
+                          stroke="currentColor"
+                          stroke-width="2"
+                        />
+                      </svg>
+                    </div>
+                    <h3 class="carousel-title">Nossos Valores</h3>
+                    <p class="carousel-description">
+                      Segurança, Respeito, Inovação, Sustentabilidade e
+                      Compromisso com o Cliente.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Botão Próximo -->
+              <button
+                class="carousel-nav carousel-nav-next"
+                aria-label="Próximo"
+              >
+                <i class="fas fa-chevron-right"></i>
+              </button>
+
+              <!-- Indicadores (dots) -->
+              <div class="carousel-indicators">
+                <button
+                  class="carousel-indicator active"
+                  data-slide="missao"
+                  aria-label="Ir para Missão"
+                ></button>
+                <button
+                  class="carousel-indicator"
+                  data-slide="visao"
+                  aria-label="Ir para Visão"
+                ></button>
+                <button
+                  class="carousel-indicator"
+                  data-slide="valores"
+                  aria-label="Ir para Valores"
+                ></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção Vantagens -->
+      <section class="vantagens" id="vantagens">
+        <div class="container">
+          <h2 class="section-title" data-animate="fade-up">Nossas Vantagens</h2>
+          <div
+            class="vantagens-carousel-wrapper"
+            data-animate="fade-up"
+            data-delay="0.2"
+          >
+            <button
+              class="vantagens-nav-btn vantagens-nav-prev"
+              aria-label="Anterior"
+            >
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="vantagens-carousel">
+              <div class="vantagens-track">
+                <!-- Card 1: Reserva Rápida -->
+                <div class="vantagem-card">
+                  <div class="vantagem-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                  </div>
+                  <h3 class="vantagem-title">Reserva Rápida</h3>
+                  <p class="vantagem-description">
+                    Garanta seu assento em segundos pelo celular ou computador.
+                    Nós cuidamos da viagem, você só se preocupa em relaxar.
+                  </p>
+                </div>
+
+                <!-- Card 2: Frota de Última Geração -->
+                <div class="vantagem-card">
+                  <div class="vantagem-icon">
+                    <i class="fas fa-bus"></i>
+                  </div>
+                  <h3 class="vantagem-title">Frota de Última Geração</h3>
+                  <p class="vantagem-description">
+                    Viaje com o máximo de conforto e segurança em nossos ônibus
+                    modernos, que oferecem a melhor relação custo-benefício.
+                  </p>
+                </div>
+
+                <!-- Card 3: Rotas em Expansão -->
+                <div class="vantagem-card">
+                  <div class="vantagem-icon">
+                    <i class="fas fa-map-marked-alt"></i>
+                  </div>
+                  <h3 class="vantagem-title">Rotas em Expansão</h3>
+                  <p class="vantagem-description">
+                    Estamos ampliando nossa rede para conectar mais destinos no
+                    Brasil, levando você a novos lugares com a qualidade Arte
+                    Transportes.
+                  </p>
+                </div>
+
+                <!-- Card 4: Viagem Monitorada -->
+                <div class="vantagem-card">
+                  <div class="vantagem-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                  </div>
+                  <h3 class="vantagem-title">Viagem Monitorada</h3>
+                  <p class="vantagem-description">
+                    Para sua total segurança, todos os nossos ônibus possuem
+                    rastreamento em tempo real, garantindo o acompanhamento da
+                    sua rota.
+                  </p>
+                </div>
+
+                <!-- Card 5: Inclusão em Movimento -->
+                <div class="vantagem-card">
+                  <div class="vantagem-icon">
+                    <i class="fas fa-wheelchair"></i>
+                  </div>
+                  <h3 class="vantagem-title">Inclusão em Movimento</h3>
+                  <p class="vantagem-description">
+                    Comprometidos com a inclusão, temos uma frota preparada para
+                    oferecer conforto e autonomia a passageiros com necessidades
+                    especiais.
+                  </p>
+                </div>
+
+                <!-- Card 6: Manutenção Contínua -->
+                <div class="vantagem-card">
+                  <div class="vantagem-icon">
+                    <i class="fas fa-shield-alt"></i>
+                  </div>
+                  <h3 class="vantagem-title">Manutenção Contínua</h3>
+                  <p class="vantagem-description">
+                    Sua tranquilidade é nossa prioridade. Nossos veículos passam
+                    por rigorosas e constantes revisões para garantir viagens
+                    sempre seguras.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <button
+              class="vantagens-nav-btn vantagens-nav-next"
+              aria-label="Próximo"
+            >
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Banner Frota -->
+      <section class="banner-frota">
+        <div class="banner-frota-container">
+          <img
+            src="banner.jpg"
+            alt="Frota moderna da Arte Transportes"
+            class="banner-frota-img"
+          />
+        </div>
+      </section>
+
+      <!-- Seção Cidades -->
+      <section class="cidades" id="cidades">
+        <div class="container">
+          <h2 class="section-title" data-animate="fade-up">
+            Principais cidades atendidas
+          </h2>
+          <div class="cidades-grid" id="cidades-container">
+            <!-- Cidades serão inseridas via JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção FAQ -->
+      <section class="faq" id="faq">
+        <div class="container">
+          <h2 class="section-title" data-animate="fade-up">
+            Perguntas Frequentes
+          </h2>
+          <div class="faq-container" data-animate="fade-up" data-delay="0.2">
+            <div class="faq-item">
+              <div class="faq-question">
+                <h3>O que é o Passe Livre?</h3>
+                <span class="faq-icon">+</span>
+              </div>
+              <div class="faq-answer">
+                <p>
+                  Tem a finalidade de garantir o acesso e a inclusão, o Passe
+                  Livre configura-se como um direito fundamental para pessoas
+                  com deficiência viajarem sem custo em ônibus, sendo uma
+                  determinação da Agência Nacional de Transporte Terrestre
+                  (ANTT) em vigor desde 2013. Essa exigência legal obriga as
+                  empresas de transporte a adequarem suas frotas e a garantirem
+                  a gratuidade a todos que atendam aos critérios estabelecidos.
+                  O benefício abrange viagens tanto em rotas interestaduais
+                  quanto intermunicipais, sendo válido para os veículos
+                  convencionais, e assegura a reserva de duas poltronas
+                  gratuitas por veículo para esse público. Para obter o bilhete
+                  sem custo, o passageiro deve estar devidamente inscrito no
+                  Programa Passe Livre e solicitar a emissão diretamente no
+                  balcão da viação na rodoviária, apresentando obrigatoriamente
+                  a credencial do Passe Livre e um documento de identidade com
+                  foto.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                <h3>Quem tem direito ao benefício?</h3>
+                <span class="faq-icon">+</span>
+              </div>
+              <div class="faq-answer">
+                <p>
+                  O benefício do Passe Livre é destinado a indivíduos que
+                  possuem deficiência física, mental, auditiva, visual ou
+                  múltipla e que, ao mesmo tempo, demonstrem baixa renda e
+                  carência socioeconômica comprovada, atendendo assim aos
+                  requisitos para usufruir da gratuidade no transporte.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                <h3>
+                  Possui acessibilidade para pessoas com deficiência ou
+                  mobilidade reduzida?
+                </h3>
+                <span class="faq-icon">+</span>
+              </div>
+              <div class="faq-answer">
+                <p>
+                  Em atendimento à legislação de acessibilidade vigente, as
+                  poltronas 01 e 02 dos ônibus convencionais em linhas
+                  intermunicipais são reservadas e adaptadas para o uso
+                  prioritário de pessoas com deficiência. Essas passagens podem
+                  ser comercializadas para o público em geral apenas com uma
+                  antecedência máxima de três horas em relação ao horário de
+                  partida da viagem. Adicionalmente, para garantir a
+                  acessibilidade e o deslocamento seguro da pessoa com
+                  deficiência ou mobilidade reduzida até o assento reservado, é
+                  utilizado um equipamento chamado cadeira de transbordo,
+                  conforme as diretrizes estabelecidas pela norma técnica ABNT
+                  NBR 15.320.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                <h3>
+                  Como funciona a viagem de ônibus com menores de 16 anos?
+                </h3>
+                <span class="faq-icon">+</span>
+              </div>
+              <div class="faq-answer">
+                <p>
+                  No Brasil, a viagem de ônibus, seja dentro do território
+                  nacional ou para o exterior, exige o cumprimento de regras
+                  específicas para menores de 16 anos. Por isso, é fundamental
+                  estar atento às diretrizes de embarque. Quando crianças com
+                  menos de 16 anos viajarem desacompanhadas, é obrigatório
+                  apresentar uma autorização de viagem assinada pelos pais ou
+                  responsáveis legais, com firma reconhecida em cartório. Este
+                  documento deve ser apresentado no momento do embarque,
+                  juntamente com a passagem e o documento de identificação da
+                  criança. Por outro lado, se a criança estiver acompanhada dos
+                  pais ou responsáveis, não há necessidade de qualquer documento
+                  especial de autorização; basta apresentar no embarque os
+                  documentos de identificação da criança, dos pais (ou
+                  responsáveis) e a passagem rodoviária. A legislação brasileira
+                  permite que adolescentes a partir de 16 anos completos viajem
+                  por todo o território nacional sem a necessidade de
+                  autorização dos responsáveis, bastando apenas a apresentação
+                  de um documento de identificação com foto.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                <h3>Passagens de ônibus para jovens (Id Jovem)</h3>
+                <span class="faq-icon">+</span>
+              </div>
+              <div class="faq-answer">
+                <p>
+                  Em conformidade com as diretrizes do Estatuto da Juventude,
+                  jovens com idade entre 15 e 29 anos têm acesso ao benefício da
+                  gratuidade em rotas de ônibus interestaduais. Para promover o
+                  direito à mobilidade, são oferecidas duas vagas gratuitas e
+                  duas vagas com 50% de desconto em cada veículo de categoria
+                  convencional. Para usufruir desse direito, o passageiro deve
+                  cumprir três requisitos: ter entre 15 e 29 anos, possuir renda
+                  familiar mensal de até dois salários mínimos e estar
+                  obrigatoriamente inscrito no Cadastro Único para Programas
+                  Sociais do Governo Federal (CadÚnico).
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção Contato -->
+      <section class="contato" id="contato">
+        <div class="container">
+          <h2 class="section-title" data-animate="fade-up">Contato</h2>
+          <div class="contato-content" data-animate="fade-up" data-delay="0.1">
+            <!-- Card 1: Telefone -->
+            <div class="contato-item">
+              <div class="contato-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M22 16.92V19.92C22.0011 20.1985 21.9441 20.4742 21.8325 20.7293C21.7209 20.9845 21.5573 21.2136 21.3521 21.4019C21.1468 21.5901 20.9046 21.7335 20.6407 21.8227C20.3769 21.9119 20.0974 21.9451 19.82 21.92C16.7428 21.5856 13.787 20.5341 11.19 18.85C8.77382 17.3147 6.72533 15.2662 5.18999 12.85C3.49997 10.2412 2.44824 7.27099 2.11999 4.18C2.095 3.90347 2.12787 3.62476 2.21649 3.36162C2.30512 3.09849 2.44756 2.85669 2.63476 2.65162C2.82196 2.44655 3.0498 2.28271 3.30379 2.17052C3.55777 2.05833 3.83233 2.00026 4.10999 2H7.10999C7.59531 1.99522 8.06679 2.16708 8.43376 2.48353C8.80073 2.79999 9.03996 3.23945 9.10999 3.72C9.23662 4.68007 9.47144 5.62273 9.80999 6.53C9.94454 6.88792 9.97366 7.27691 9.89391 7.65088C9.81415 8.02485 9.62886 8.36811 9.35999 8.64L8.08999 9.91C9.51355 12.4135 11.5865 14.4864 14.09 15.91L15.36 14.64C15.6319 14.3711 15.9751 14.1858 16.3491 14.1061C16.7231 14.0263 17.1121 14.0555 17.47 14.19C18.3773 14.5286 19.3199 14.7634 20.28 14.89C20.7658 14.9605 21.2094 15.2032 21.5265 15.5715C21.8437 15.9399 22.0122 16.4096 22 16.92Z"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="contato-details">
+                <h4>Telefone</h4>
+                <p>(38) 3220-8759</p>
+              </div>
+            </div>
+
+            <!-- Card 2: E-mail -->
+            <div class="contato-item">
+              <div class="contato-icon">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <polyline
+                    points="22,6 12,13 2,6"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="contato-details">
+                <h4>E-mail</h4>
+                <p>arte-turismo@bol.com.br</p>
+              </div>
+            </div>
+
+            <!-- Card 3: Localização -->
+            <a
+              href="https://maps.app.goo.gl/bhbypYq5kUGnYnHQ9"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contato-item contato-item-link"
+            >
+              <div class="contato-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contato-details">
+                <h4>Clique e veja a Localização</h4>
+                <p>Rodoviária de Porteirinha</p>
+              </div>
+            </a>
+          </div>
+          <div class="contato-cta" data-animate="fade-up" data-delay="0.2">
+            <a
+              href="#"
+              class="cta-button whatsapp-btn"
+              id="cta-whatsapp-contato"
+            >
+              <span>Falar no WhatsApp</span>
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12 2C6.477 2 2 6.477 2 12C2 14.156 2.673 16.168 3.84 17.828L2.5 22.5L7.266 21.228C8.847 21.758 10.493 22 12 22C17.523 22 22 17.523 22 12C22 6.477 17.523 2 12 2ZM17.435 15.158C17.218 15.655 16.1 16.168 15.54 16.347C14.98 16.527 14.42 16.527 13.86 16.347C13.299 16.168 12.016 15.772 10.51 14.606C9.278 13.67 8.441 12.428 8.163 11.95C7.886 11.472 7.629 10.835 7.629 10.298C7.629 9.761 7.788 9.382 7.947 9.176C8.086 9.006 8.354 8.718 8.572 8.468C8.789 8.217 9.057 8.18 9.227 8.143C9.397 8.106 9.615 8.106 9.785 8.106C9.954 8.106 10.169 8.106 10.354 8.423C10.54 8.74 10.879 9.613 10.954 9.792C11.029 9.971 11.029 10.151 10.954 10.33C10.879 10.51 10.804 10.584 10.635 10.771C10.465 10.95 10.316 11.129 10.166 11.335C10.016 11.541 9.875 11.685 9.755 11.83C9.635 11.974 9.53 12.086 9.68 12.23C9.83 12.374 11.75 15.222 14.542 16.485C15.352 16.853 15.897 16.792 16.204 16.755C16.481 16.718 17.394 16.4 17.579 16.183C17.765 15.967 17.765 15.795 17.728 15.688C17.691 15.581 17.579 15.397 17.435 15.158Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-info">
+            <h4>Arte Transportes</h4>
+            <p>&copy; 2025. Produzido por Iran Antunes.</p>
+          </div>
+          <div class="footer-email">
+            <p>arte-turismo@bol.com.br</p>
+          </div>
+          <div class="footer-sac">
+            <a
+              href="tel:+553832208759"
+              class="sac-link"
+              aria-label="Ligar para o SAC"
+            >
+              <i class="fas fa-headset" aria-hidden="true"></i>
+              <span>SAC: (38) 3220-8759</span>
+            </a>
+          </div>
+          <!-- Instagram da empresa - ALTERE O @ AQUI -->
+          <div class="footer-social">
+            <p>
+              Siga-nos no Instagram:
+              <a
+                href="https://www.instagram.com/artetransportesoficial"
+                target="_blank"
+                rel="noopener"
+                class="instagram-link"
+                >@artetransportesoficial</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <div class="fab-container">
+      <a
+        href="https://wa.me/553832208759?text=Olá! Quero comprar uma passagem com a Arte Transportes."
+        class="fab whatsapp-fab pulse"
+        id="fab-whatsapp"
+        title="Comprar Passagem"
+        target="_blank"
+        rel="noopener"
+      >
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M12 2C6.477 2 2 6.477 2 12C2 14.156 2.673 16.168 3.84 17.828L2.5 22.5L7.266 21.228C8.847 21.758 10.493 22 12 22C17.523 22 22 17.523 22 12C22 6.477 17.523 2 12 2ZM17.435 15.158C17.218 15.655 16.1 16.168 15.54 16.347C14.98 16.527 14.42 16.527 13.86 16.347C13.299 16.168 12.016 15.772 10.51 14.606C9.278 13.67 8.441 12.428 8.163 11.95C7.886 11.472 7.629 10.835 7.629 10.298C7.629 9.761 7.788 9.382 7.947 9.176C8.086 9.006 8.354 8.718 8.572 8.468C8.789 8.217 9.057 8.18 9.227 8.143C9.397 8.106 9.615 8.106 9.785 8.106C9.954 8.106 10.169 8.106 10.354 8.423C10.54 8.74 10.879 9.613 10.954 9.792C11.029 9.971 11.029 10.151 10.954 10.33C10.879 10.51 10.804 10.584 10.635 10.771C10.465 10.95 10.316 11.129 10.166 11.335C10.016 11.541 9.875 11.685 9.755 11.83C9.635 11.974 9.53 12.086 9.68 12.23C9.83 12.374 11.75 15.222 14.542 16.485C15.352 16.853 15.897 16.792 16.204 16.755C16.481 16.718 17.394 16.4 17.579 16.183C17.765 15.967 17.765 15.795 17.728 15.688C17.691 15.581 17.579 15.397 17.435 15.158Z"
+            fill="currentColor"
+          />
+        </svg>
+      </a>
+    </div>
+
+    <!-- JavaScript (defer para melhor performance) -->
+    <script src="script.js" defer></script>
+  </body>
+</html>
